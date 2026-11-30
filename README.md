@@ -1,6 +1,6 @@
-# RDHEI in Encrypted Domain — End-to-End Correctness
+# RDHEI in Encrypted Domain
 
-Reversible data hiding in encrypted images (RDHEI) based on candidate-permutation orbit encoding in the encrypted domain. This repository is a minimal, self-contained verification of embed → extract → lossless recovery, for block sizes **H = 2…10**, on synthetic images (**no external dataset needed**).
+Reversible data hiding in encrypted images (RDHEI) based on candidate-permutation orbit encoding in the encrypted domain. This repository is a minimal, self-contained verification of embed → extract → lossless recovery, for block sizes **H = 2…10**, on synthetic images .
 
 ## Quick start
 
