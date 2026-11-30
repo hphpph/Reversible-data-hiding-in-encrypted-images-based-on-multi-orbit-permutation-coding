@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 运行产物（不随代码上传；README 第 6 节未把这些算进发布内容）
+_verify_run/
+_smoke/
+results/
+*.png
+*.pgm
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
